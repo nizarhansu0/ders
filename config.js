@@ -2,7 +2,7 @@
 window.SITE_CONFIG = {
   appUrl: "",       // Örn: https://....eas....app
   apkUrl: "",       // EAS Build APK indirme bağlantısı
-  repoUrl: "",      // https://github.com/KULLANICI/takim-3-egzersiz
+  repoUrl: "https://github.com/nizarhansu0/ders", // Bu tanıtım sitesinin kaynak deposu
   youtubeUrl: "",   // Takımın YouTube kanal bağlantısı
   introVideoId: "", // Tanıtım videosunun YouTube video kimliği
   short1Url: "https://www.youtube.com/shorts/oRNx8yVCqKg",
