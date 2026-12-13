@@ -5,8 +5,8 @@ window.SITE_CONFIG = {
   repoUrl: "",      // https://github.com/KULLANICI/takim-3-egzersiz
   youtubeUrl: "",   // Takımın YouTube kanal bağlantısı
   introVideoId: "", // Tanıtım videosunun YouTube video kimliği
-  short1Url: "",
-  short2Url: "",
+  short1Url: "https://www.youtube.com/shorts/oRNx8yVCqKg",
+  short2Url: "https://www.youtube.com/shorts/3bNPaflpPsU",
   metrics: {
     geminiV1Average: "", geminiV1Seconds: "",
     geminiV2Average: "", geminiV2Seconds: "",
